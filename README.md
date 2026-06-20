@@ -1,15 +1,56 @@
 # MindCache
 
-MindCache is a local desktop notes app for quickly saving raw thoughts, code snippets, bugs, concepts, commands, study notes, and anything else worth remembering. The first version is intentionally simple: open the app, dump a note, save it locally, and search it later.
+MindCache is a local-first desktop notes app for quickly saving raw thoughts, code snippets, bugs, concepts, commands, study notes, and anything else worth remembering.
 
-The long-term goal is to add AI features that can recall saved notes, summarize them, quiz you, and answer questions using your notes as context. MindCache will start as a local-first Windows app built with Tauri, React, TypeScript, and SQLite.
+The first version is intentionally simple: open the app, dump a note, save it locally, and search it later.
 
-### User's Guide:
+## Current Status
 
-Click this link to download windows executable (not yet implemented)
+MindCache is in early development.
 
-### Developer's Guide:
+The project currently uses Python 3.13 and uv for dependency and virtual-environment management.
 
-Need to download the following global tools:
-... To be continued
-* 
+The app can currently be started with:
+
+```powershell
+uv run mindcache
+```
+
+Notes, storage, search, and the desktop interface have not been implemented yet.
+
+## User Guide
+
+A Windows executable is not available yet.
+
+## Developer Setup
+
+Required global tools:
+
+* Git
+* Python 3.13 or newer
+* uv
+
+Clone the repository:
+
+```powershell
+git clone <repository-url>
+cd MindCache
+```
+
+Set up the project environment:
+
+```powershell
+uv sync
+```
+
+Run MindCache:
+
+```powershell
+uv run mindcache
+```
+
+In VS Code, select the project interpreter:
+
+```txt
+.venv\Scripts\python.exe
+```
